@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../components/PlaceholderPage"; export default function AdminPackagesPage() { return <PlaceholderPage eyebrow="Admin · Packages" title="Package management." description="Create and maintain curated travel packages." />; }

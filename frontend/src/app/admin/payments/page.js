@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../components/PlaceholderPage"; export default function AdminPaymentsPage() { return <PlaceholderPage eyebrow="Admin · Payments" title="Payment tracking." description="Monitor payment status and receipts." />; }

@@ -1,0 +1,2 @@
+import PlaceholderPage from "../../components/PlaceholderPage";
+export default function AdminPage() { return <PlaceholderPage eyebrow="Admin panel" title="Ghumzo operations, in one view." description="The admin overview will surface enquiries, trips, packages and payments." links={[{ label: "Enquiries", href: "/admin/enquiries" }, { label: "Customers", href: "/admin/customers" }, { label: "Trips", href: "/admin/trips" }]} />; }

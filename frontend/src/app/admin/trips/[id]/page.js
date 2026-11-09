@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../../components/PlaceholderPage"; export default async function AdminTripDetailsPage({ params }) { const { id } = await params; return <PlaceholderPage eyebrow={`Admin · Trip ${id}`} title="Trip operations." description="Manage itinerary progress, bookings and customer updates." />; }

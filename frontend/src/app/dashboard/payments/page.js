@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../components/PlaceholderPage"; export default function PaymentsPage() { return <PlaceholderPage eyebrow="Dashboard · Payments" title="Payment history." description="Service fees and payment receipts will appear here." />; }

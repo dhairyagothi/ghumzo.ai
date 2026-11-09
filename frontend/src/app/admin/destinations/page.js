@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../components/PlaceholderPage"; export default function DestinationsPage() { return <PlaceholderPage eyebrow="Admin · Destinations" title="Destination content." description="Manage places, guides and destination metadata." />; }

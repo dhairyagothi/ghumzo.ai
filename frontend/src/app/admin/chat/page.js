@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../components/PlaceholderPage"; export default function AdminChatPage() { return <PlaceholderPage eyebrow="Admin · Chat" title="Customer conversations." description="A shared inbox for the Ghumzo travel team." />; }

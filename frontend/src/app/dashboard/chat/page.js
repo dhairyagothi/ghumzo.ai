@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../components/PlaceholderPage"; export default function ChatPage() { return <PlaceholderPage eyebrow="Dashboard · Chat" title="Your Ghumzo conversation." description="Chat with the travel team about your trip here." />; }

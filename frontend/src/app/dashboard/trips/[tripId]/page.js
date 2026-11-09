@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../../components/PlaceholderPage"; export default async function TripDetailsPage({ params }) { const { tripId } = await params; return <PlaceholderPage eyebrow={`Dashboard · Trip ${tripId}`} title="Your trip details." description="The itinerary, bookings and trip actions will be shown on this detail page." />; }

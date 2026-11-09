@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../components/PlaceholderPage"; export default function StaffPage() { return <PlaceholderPage eyebrow="Admin · Staff" title="Team access." description="Manage internal users and roles." />; }

@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../../components/PlaceholderPage"; export default async function CustomerDetailsPage({ params }) { const { id } = await params; return <PlaceholderPage eyebrow={`Admin · Customer ${id}`} title="Customer record." description="Customer profile, requests and trip history will appear here." />; }

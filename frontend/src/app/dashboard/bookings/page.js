@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../components/PlaceholderPage"; export default function BookingsPage() { return <PlaceholderPage eyebrow="Dashboard · Bookings" title="Booking assistance." description="Track booking support across flights, stays and experiences." />; }

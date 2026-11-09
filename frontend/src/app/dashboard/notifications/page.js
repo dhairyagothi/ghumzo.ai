@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../components/PlaceholderPage"; export default function NotificationsPage() { return <PlaceholderPage eyebrow="Dashboard · Notifications" title="Stay up to date." description="Trip updates and important notifications will appear here." />; }

@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../components/PlaceholderPage"; export default function BookingRequestsPage() { return <PlaceholderPage eyebrow="Admin · Booking requests" title="Booking assistance queue." description="Review and assign customer booking requests." />; }

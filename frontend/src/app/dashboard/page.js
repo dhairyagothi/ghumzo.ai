@@ -1,0 +1,2 @@
+import PlaceholderPage from "../../components/PlaceholderPage";
+export default function DashboardPage() { return <PlaceholderPage eyebrow="Customer dashboard" title="Your trips, all together." description="Your upcoming journeys, requests and booking updates will appear here." links={[{ label: "View trips", href: "/dashboard/trips" }, { label: "My requests", href: "/dashboard/requests" }, { label: "Profile", href: "/dashboard/profile" }]} />; }

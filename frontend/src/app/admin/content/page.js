@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../components/PlaceholderPage"; export default function ContentPage() { return <PlaceholderPage eyebrow="Admin · Content" title="Website content." description="Manage landing page copy, guides and marketing content." />; }

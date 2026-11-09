@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../../components/PlaceholderPage"; export default async function EnquiryDetailsPage({ params }) { const { id } = await params; return <PlaceholderPage eyebrow={`Admin · Enquiry ${id}`} title="Enquiry details." description="Customer requirements and internal follow-up actions will appear here." />; }

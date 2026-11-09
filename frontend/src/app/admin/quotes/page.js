@@ -1,0 +1,1 @@
+import PlaceholderPage from "../../../components/PlaceholderPage"; export default function QuotesPage() { return <PlaceholderPage eyebrow="Admin · Quotes" title="Custom quotations." description="Prepare and track trip quotations for customers." />; }
