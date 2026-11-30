@@ -198,13 +198,13 @@ export default function Hero() {
                     >
                         <Users size={19} className="text-accent" /> Travellers
                     </button>
-                    <button
-                        type="submit"
+                    <a
+                        href="/planner"
                         data-testid="hero-search-button"
                         className="animate-shimmer flex items-center justify-center gap-2 rounded-full bg-accent px-8 py-3.5 text-[15px] font-bold text-white transition-all duration-300 hover:bg-accent-deep hover:shadow-lift active:scale-95"
                     >
-                        <Search size={17} /> Search
-                    </button>
+                        <Search size={17} /> Plan with Voice
+                    </a>
                 </motion.form>
 
                 {/* Feature strip with staggered entrance */}

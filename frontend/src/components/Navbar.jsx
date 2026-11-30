@@ -7,9 +7,9 @@ import Logo from "./Logo";
 
 const links = [
     { label: "Home", href: "/" },
-    { label: "Plan Your Trip", href: "/plan-your-trip", chevron: true },
+    { label: "Voice Planner", href: "/planner", chevron: true },
+    { label: "My Trips", href: "/my-trips" },
     { label: "Explore India", href: "/explore", chevron: true },
-    { label: "Travel Guides", href: "/explore" },
     { label: "About Us", href: "/about" },
 ];
 
@@ -55,11 +55,11 @@ export default function Navbar() {
                         <Heart size={19} />
                     </button>
                     <a
-                        href="/plan-your-trip"
+                        href="/planner"
                         data-testid="nav-get-started-button"
                         className="group hidden items-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-bold text-cream transition-all duration-300 hover:bg-accent hover:shadow-lift sm:flex"
                     >
-                        Get Started
+                        Start Voice Planner
                         <ArrowRight size={16} className="transition-transform duration-300 group-hover:translate-x-1" />
                     </a>
                     <button
