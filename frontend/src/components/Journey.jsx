@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { CalendarCheck, Route, UserRound, PenLine, MapPin, Car, ArrowRight, Navigation } from "lucide-react";
-import { IMG } from "../Lib/image";
+import { IMG } from "../lib/image";
 import { Reveal, Eyebrow, CheckItem, EASE } from "./bits";
 
 const itinerary = [

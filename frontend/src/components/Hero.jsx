@@ -20,7 +20,7 @@ import {
     Luggage,
     Sparkles,
 } from "lucide-react";
-import { IMG } from "../Lib/image";
+import { IMG } from "../lib/image";
 import { EASE, Scribble } from "./bits";
 
 const strip = [

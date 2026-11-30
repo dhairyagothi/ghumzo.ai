@@ -2,7 +2,7 @@
 
 import { motion, useReducedMotion } from "framer-motion";
 import { Rocket, CalendarCheck, ShieldCheck, Wallet, UserCheck, Sparkles, Plane, BedDouble, Bus, Star, Check, Camera } from "lucide-react";
-import { IMG } from "../Lib/image";
+import { IMG } from "../lib/image";
 import { Reveal, Eyebrow, CheckItem, EASE } from "./bits";
 
 const rows = [

@@ -1,7 +1,7 @@
 "use client";
 
 import { Rocket, Sparkles, Plane, BedDouble, Map, Star, ArrowRight } from "lucide-react";
-import { IMG } from "../Lib/image";
+import { IMG } from "../lib/image";
 import { Reveal, Eyebrow, Scribble } from "./bits";
 
 const chips = [

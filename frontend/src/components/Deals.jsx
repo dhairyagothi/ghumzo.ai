@@ -2,7 +2,7 @@
 
 import { motion, useReducedMotion } from "framer-motion";
 import { LineChart, BellRing, Scale, Bookmark, Eye } from "lucide-react";
-import { IMG } from "../Lib/image";
+import { IMG } from "../lib/image";
 import { Reveal, Eyebrow, CheckItem } from "./bits";
 
 const checks = [

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Briefcase, Star, CalendarDays, Bot, Heart, Moon, ArrowLeft, ArrowRight } from "lucide-react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
-import { IMG } from "../Lib/image";
+import { IMG } from "../lib/image";
 import { Reveal, Eyebrow, CheckItem } from "./bits";
 
 const packages = [
